@@ -1,3 +1,4 @@
+schedule clear letter:music_lower
 areamusic set official fadein 0
 areamusic set official volume 10
 scoreboard players set #active letterfilm 1

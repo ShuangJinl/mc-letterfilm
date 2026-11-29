@@ -1,3 +1,4 @@
+schedule clear letter:music_lower
 scoreboard players set #active letterfilm 0
 letterfilm @a false
 horrorscene fadeclear @a
