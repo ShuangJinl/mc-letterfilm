@@ -2247,3 +2247,6 @@ execute if score #time letterfilm matches 1 run areamusic set official fadein 50
 execute if score #time letterfilm matches 1882 run areamusic set official fadein 1000
 execute if score #time letterfilm matches 1883 run areamusic set official volume 25
 execute if score #time letterfilm matches 1903 run areamusic set official fadein 5000
+execute if score #time letterfilm matches 2083 run areamusic set official volume 10
+execute if score #time letterfilm matches 2082 run areamusic set official fadein 0
+execute if score #time letterfilm matches 2084 run areamusic set official fadein 5000
