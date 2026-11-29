@@ -1,0 +1,1 @@
+{"schemaVersion": 1, "id": "letterfilm", "version": "${version}", "name": "小蝶的信 · 影视控制", "environment": "*", "entrypoints": {"main": ["com.letterfilm.LetterFilm"], "client": ["com.letterfilm.FilmClient"]}, "mixins": [{"config": "letterfilm.mixins.json", "environment": "client"}], "depends": {"fabricloader": ">=0.16.9", "minecraft": "~1.21", "java": ">=21", "fabric-api": "*"}}

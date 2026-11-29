@@ -1,0 +1,14 @@
+scoreboard players set #active letterfilm 0
+letterfilm @a false
+horrorscene fadeclear @a
+title @a clear
+gamemode adventure @a
+stopsound @a voice letterfilm:letter_1
+stopsound @a voice letterfilm:letter_2
+stopsound @a voice letterfilm:letter_3
+stopsound @a voice letterfilm:letter_4
+stopsound @a voice letterfilm:letter_5
+stopsound @a voice letterfilm:letter_6
+stopsound @a voice letterfilm:letter_7
+stopsound @a voice letterfilm:letter_8
+areamusic set official fadein 5000
